@@ -4,7 +4,7 @@ AlephN uses this repository to document choices behind public licenses, technica
 
 ## Index
 
-- [RFC-0001 · Why ARL 1.0 uses entity-level eligibility](RFC-0001.md) records the rationale, scope, risks and unanswered questions for [ARL 1.0](https://alephn.org/licenses/arl-1.0/). Its status is informational.
+- [RFC-0001 · Why ARL 1.0 uses entity-level eligibility](RFC-0001.md) records the rationale, scope, risks and unanswered questions for [ARL 1.0](https://github.com/alephn-org/licenses/releases/tag/v1.0.0). Its status is informational.
 
 ## How review works
 
@@ -16,4 +16,4 @@ AlephN uses this repository to document choices behind public licenses, technica
 
 A published design record does not establish consensus, legal approval or a finding about an individual provider. A discussion post has no effect on a project's existing license. Direct licensing inquiries or compliance notices to the relevant rights holder or other proper recipient. Avoid posting private, privileged or operationally sensitive information.
 
-[About AlephN](https://alephn.org/about/) · [RFC index](https://alephn.org/rfc/)
+[About AlephN](https://github.com/alephn-org) · [RFC index](https://github.com/alephn-org/rfcs)
